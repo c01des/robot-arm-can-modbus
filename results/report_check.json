@@ -1,0 +1,102 @@
+{
+  "messages": [
+    {
+      "name": "consigne (set point)",
+      "payload_bits": 24,
+      "dlc": 3,
+      "frames": 1,
+      "frame_bits": 71,
+      "frame_bits_worst_stuffing": 85
+    },
+    {
+      "name": "commande (command)",
+      "payload_bits": 30,
+      "dlc": 4,
+      "frames": 1,
+      "frame_bits": 79,
+      "frame_bits_worst_stuffing": 95
+    },
+    {
+      "name": "position (measurement)",
+      "payload_bits": 60,
+      "dlc": 8,
+      "frames": 3,
+      "frame_bits": 111,
+      "frame_bits_worst_stuffing": 135
+    }
+  ],
+  "cycle_period_ms": 10.0,
+  "cycle_bits": 483,
+  "cycle_bits_worst_stuffing": 585,
+  "max_bit_time_us": 20.7,
+  "min_bit_rate_kbps": 48.3,
+  "min_bit_rate_worst_stuffing_kbps": 58.5,
+  "bus_load": {
+    "50 kbps": {
+      "nominal": 0.966,
+      "worst_stuffing": 1.17
+    },
+    "100 kbps": {
+      "nominal": 0.483,
+      "worst_stuffing": 0.585
+    },
+    "125 kbps": {
+      "nominal": 0.3864,
+      "worst_stuffing": 0.468
+    }
+  },
+  "report_registers": {
+    "btr0": "0xC7",
+    "btr1": "0x34",
+    "tq_us": 1.0,
+    "tq_per_bit": 10,
+    "bit_rate_kbps": 100.0,
+    "sample_point": 0.6
+  },
+  "minimal_fix_50k": {
+    "btr0": "0xCF",
+    "btr1": "0x34",
+    "sample_point": 0.6
+  },
+  "corrected": {
+    "50 kbps": {
+      "btr0": "0x49",
+      "btr1": "0x1C",
+      "brp": 9,
+      "tq_us": 1.25,
+      "tq_per_bit": 16,
+      "tseg1": 13,
+      "tseg2": 2,
+      "sjw": 2,
+      "sample_point": 0.875
+    },
+    "100 kbps": {
+      "btr0": "0x44",
+      "btr1": "0x1C",
+      "brp": 4,
+      "tq_us": 0.625,
+      "tq_per_bit": 16,
+      "tseg1": 13,
+      "tseg2": 2,
+      "sjw": 2,
+      "sample_point": 0.875
+    },
+    "500 kbps": {
+      "btr0": "0x40",
+      "btr1": "0x1C",
+      "brp": 0,
+      "tq_us": 0.125,
+      "tq_per_bit": 16,
+      "tseg1": 13,
+      "tseg2": 2,
+      "sjw": 2,
+      "sample_point": 0.875
+    }
+  },
+  "modbus": {
+    "rtu_request": "01 03 00 01 00 01 D5 CA",
+    "rtu_response": "01 03 02 12 34 B5 33",
+    "tcp_request": "00 01 00 00 00 06 12 03 00 01 00 01",
+    "tcp_response": "00 01 00 00 00 05 12 03 02 12 34"
+  }
+}

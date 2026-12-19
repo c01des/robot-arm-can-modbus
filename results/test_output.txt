@@ -1,0 +1,35 @@
+Output of: python -m pytest -v (Python 3.14, gcc 13.2, Windows 10)
+
+test_bit_timing.py::test_report_register_arithmetic PASSED
+test_bit_timing.py::test_report_registers_give_100_kbps PASSED
+test_bit_timing.py::test_report_segment_choice_is_not_8_tq PASSED
+test_bit_timing.py::test_corrected_settings[50000.0-73-28] PASSED
+test_bit_timing.py::test_corrected_settings[100000.0-68-28] PASSED
+test_bit_timing.py::test_corrected_settings[500000.0-64-28] PASSED
+test_bit_timing.py::test_minimal_fix_keeps_report_segments PASSED
+test_bit_timing.py::test_every_solution_is_exact_and_valid PASSED
+test_bit_timing.py::test_check_catches_bad_values PASSED
+test_c_driver.py::test_sja1000_driver PASSED
+test_can_budget.py::test_dlc_matches_report PASSED
+test_can_budget.py::test_frame_bits_match_report PASSED
+test_can_budget.py::test_cycle_total_matches_report PASSED
+test_can_budget.py::test_cycle_period_and_min_rate_match_report PASSED
+test_can_budget.py::test_worst_case_stuffing PASSED
+test_can_budget.py::test_50kbps_has_no_margin PASSED
+test_can_budget.py::test_bad_dlc PASSED
+test_modbus.py::test_crc_known_values PASSED
+test_modbus.py::test_rtu_read_round_trip PASSED
+test_modbus.py::test_broadcast_read_gets_no_reply PASSED
+test_modbus.py::test_report_rtu_request_is_incomplete PASSED
+test_modbus.py::test_wrong_address_and_bad_crc_are_ignored PASSED
+test_modbus.py::test_tcp_frames_and_length_field PASSED
+test_modbus.py::test_report_tcp_length_0004_is_rejected PASSED
+test_modbus.py::test_server_flowchart_branches[\x06\x00\x01\x00\x05-\x86\x01] PASSED
+test_modbus.py::test_server_flowchart_branches[\x03\x00\t\x00\x01-\x83\x02] PASSED
+test_modbus.py::test_server_flowchart_branches[\x03\x00\x01\x00\x00-\x83\x03] PASSED
+test_modbus.py::test_server_flowchart_branches[\x03\x00\x01\x00~-\x83\x03] PASSED
+test_modbus.py::test_server_flowchart_branches[\x03\x00\x01\x00\x03-\x03\x06\x124\x00B\x00\x07] PASSED
+test_modbus.py::test_execution_failure_gives_exception_04 PASSED
+test_tcp_server.py::test_read_one_register PASSED
+test_tcp_server.py::test_exception_over_tcp PASSED
+============================= 32 passed ==============================
